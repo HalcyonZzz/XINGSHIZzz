@@ -1,0 +1,15 @@
+{
+  "plugins": [
+    {
+      "id": "document-parser",
+      "name": "文档解析",
+      "author": "星识",
+      "description": "",
+      "version": "0.1.0",
+      "packageUrl": "https://github.com/HalcyonZzz/XINGSHIZzz/releases/download/plugin-document-parser-v0.1.0/document-parser-0.1.0.zip",
+      "sha256": "f5d2328acfb2a1e619698eac514d152e10d12e0e382f85d232b14f8319f43b01",
+      "sizeBytes": 5809530,
+      "icon": "File"
+    }
+  ]
+}
