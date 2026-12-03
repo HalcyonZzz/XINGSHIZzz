@@ -1,8 +1,8 @@
 {
   "applicationId": "app.xingshi.phone",
-  "versionCode": 10,
-  "versionName": "0.1.0Beta",
-  "apkUrl": "https://github.com/HalcyonZzz/XINGSHIZzz/releases/download/phone-v0.1.0Beta/XINGSHIPhone-0.1.0Beta.apk",
-  "sizeBytes": 15044014,
-  "sha256": "8b2c8b9b46ae3e307f0cf1dd59cb9e8e83a941dcac8008fd4fc921289aeda470"
+  "versionCode": 11,
+  "versionName": "0.1.1Beta",
+  "apkUrl": "https://github.com/HalcyonZzz/XINGSHIZzz/releases/download/phone-v0.1.1Beta/XINGSHIPhone-0.1.1Beta.apk",
+  "sizeBytes": 15054814,
+  "sha256": "b13c2dd5286a41bc23cb0fa3acd4dd48e3fd6b3c6f3b2831c4957c58fc09c4cb"
 }
