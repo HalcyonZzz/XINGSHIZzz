@@ -1,9 +1,9 @@
 {
   "applicationId": "app.xingshi",
-  "versionCode": 13,
-  "versionName": "0.1.1Beta",
+  "versionCode": 14,
+  "versionName": "0.1.2Beta",
   "minSdk": 26,
-  "apkUrl": "https://github.com/HalcyonZzz/XINGSHIZzz/releases/download/v0.1.1Beta/XINGSHI-0.1.1Beta.apk",
-  "sizeBytes": 5958377,
-  "sha256": "d568c6cca6a6d076fe1a82c4e36114ffff44bbc135eff37e13e24feb686d9b17"
+  "apkUrl": "https://github.com/HalcyonZzz/XINGSHIZzz/releases/download/v0.1.2Beta/XINGSHI-0.1.2Beta.apk",
+  "sizeBytes": 5957693,
+  "sha256": "9b07fa12a24ab48185e2112db052703681c1b4ccd1540ac45ea4eed358de9268"
 }
